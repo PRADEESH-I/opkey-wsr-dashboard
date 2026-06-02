@@ -1,0 +1,13 @@
+# Don't commit the sidecar folder from "Save Page As"
+Test Progress — Creation + Execution Dashboard_files/
+# Don't commit the original-named HTML (we commit index.html instead)
+Test Progress — Creation + Execution Dashboard.html
+# OS clutter
+Thumbs.db
+.DS_Store
+desktop.ini
+# Editor clutter
+.vscode/
+.idea/
+# Claude Code per-project state (local only)
+.claude/
